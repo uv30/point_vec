@@ -1,4 +1,7 @@
+#ifndef POINT_VEC_H
+#define POINT_VEC_H
 #include "point_vec.h"
+#endif /*POINT_VEC_H*/
 
 int main(void) {
 	PointVec my_vec;
