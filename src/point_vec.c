@@ -1,4 +1,7 @@
+#ifndef POINT_VEC_H
+#define POINT_VEC_H
 #include "point_vec.h"
+#endif /*POINT_VEC_H*/
 
 extern Point new_point(unsigned char x, unsigned char y) {
 	Point self;
@@ -48,11 +51,5 @@ extern void point_vec_format(PointVec *self) {
 		); 
 	}
 	printf("}\n");
-	return;
-}
-
-extern void simple(void) {
-	printf("yep, it's literally that simple and it's past me now\n");
-	printf("well, it was just a bunch of bullshit!! XO, haha....\n");
 	return;
 }
