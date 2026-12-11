@@ -1,6 +1,6 @@
 #ifndef POINT_VEC_H
 #define POINT_VEC_H
-#include "point_vec.h"
+#include <point_vec.h>
 #endif /*POINT_VEC_H*/
 
 extern Point new_point(unsigned char x, unsigned char y) {
